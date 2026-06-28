@@ -1,0 +1,104 @@
+
+
+
+nav {
+background-attachment: fixed;
+overflow: hidden;
+position: sticky;
+width: 1700px;
+height: 45px;
+padding: 1em;
+top: 0;
+z-index:1000 ;
+
+}
+
+nav a {
+float: left;
+display: block;
+text-decoration: none;
+
+background-color: blue;
+text-align: center;
+padding: 20px 160px;
+
+}
+
+nav a:hover{
+    color: chartreuse;
+    background-color: darkorange;
+    scroll-padding-inline: 5px;
+    
+
+    
+
+    
+}
+
+body {
+
+    
+    
+    
+    color:rgb(12, 12, 12);
+    
+    font-family: 'Times New Roman', Times, serif;
+    align-content: center;
+    
+}
+h2 {color:blue; font-family: 'Times New Roman', Times, serif;}
+h3 {color: blue; font-family: 'Times New Roman', Times, serif;}
+
+
+  
+
+
+ul {background-color: antiquewhite;}
+h1{
+color: blue;
+    
+    font-family: 'Times New Roman', Times, serif;
+    background-color: antiquewhite;
+    background-attachment: fixed;
+background-position: center;
+text-align: center;
+    
+}
+footer {
+    text-align: center;
+    background-color: blue;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    position: fixed;
+    width: 100%;
+
+}
+
+a {color: ghostwhite;}
+.footer-columns{
+    float: left;
+    width: 25%;
+    margin: 20px;
+}
+form{
+    width: 200px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10 px rgba(0, 0, 0.1);
+
+}
+label {
+    display: block;
+    margin-bottom: 10px;
+
+}
+
+
+
+button{
+    background-color: blue;
+    border-radius: 5px;
+}
